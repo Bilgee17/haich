@@ -1,0 +1,43 @@
+<!DOCTYPE>
+<html>
+	<head>
+		<title>rock,paper,scissors</title>
+		<style>
+			body{
+				 background:#3498db;
+				background: #833AB4;
+				background: linear-gradient(90deg, rgba(131, 58, 180, 1) 0%, rgba(253, 29, 29, 1) 50%, rgba(252, 176, 69, 1) 100%);
+				display:flex;
+				justify-content:center;
+				align-items:center;
+				height:100vh;
+				}
+			.game{
+				background-color:#fff;
+				padding:10px;
+				width:550px;
+				}
+				
+			.game img{
+			
+				width:31%;
+				cursor:pointer;
+				}
+		</style>
+	</head>
+	<body>
+		<div class="game">
+			<p class="cPoint">Computer point : 0 </p>
+			<p class="pPoint">Player point : 0 </p>
+			<img onclick="play ('rock')" src="https://rock-paper-scissors-lilac-alpha.vercel.app/static/media/rock.png">
+			<img  onclick="play ('scissors')" src="https://i.pinimg.com/474x/67/eb/fd/67ebfd32e898b4ec3ae4e59ae33832c8.jpg">
+			<img onclick="play ('paper')"  src="https://rock-paper-scissors-lilac-alpha.vercel.app/static/media/paper.png">
+			<p class="pChoice">Player choice :</p>
+			<p class="cChoice">Computer choice :</p>
+			<p class="result">Winner :</p>
+			<button>Reset</button>
+		</div>
+	
+		<script src="app.js"></script>
+	</body>
+</html>
